@@ -64,7 +64,7 @@ time = "=0.3.55"
 # `*const SECURITY_ATTRIBUTES`, and the symbol is omitted from the
 # compiled crate when the feature is off. dropping the feature here
 # regresses to E0432 on the windows desktop build.
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_System_JobObjects",
